@@ -223,7 +223,7 @@ export function compile(helper: LocaleHelper): Pattern<HandlerResult>[] {
     {
       name: 'full24',
       regex: helper.compile(
-        '(?:^|[\\sT])(_H24_):(_MIN_):(_SEC_)(?:\\.(_MS_))?(Z)?$',
+        '(?:^|[\\sT])(_H24_):(_MIN_):(_SEC_)(?:\\.(_MS_))?(?:\\s*(_OFFSET_)|(Z))?$',
       ),
       handler: handlerWith([
         '',
@@ -231,6 +231,7 @@ export function compile(helper: LocaleHelper): Pattern<HandlerResult>[] {
         'minute',
         'second',
         'millisecond',
+        'offset',
         'zone',
       ]),
     },
