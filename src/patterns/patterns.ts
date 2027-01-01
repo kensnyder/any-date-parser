@@ -351,6 +351,11 @@ export function compile(helper: LocaleHelper): Pattern<HandlerResult>[] {
       handler: handlerWith(['', 'day', 'month', 'year']),
     },
     {
+      name: 'ym',
+      regex: helper.compile('^(_YEAR4_)([./-])(_MONTH2_)$'),
+      handler: handlerWith(['', 'year', '', 'month']),
+    },
+    {
       name: 'yearLoose',
       regex: helper.compile('_YEAR4_'),
       handler: handlerWith(['year']),

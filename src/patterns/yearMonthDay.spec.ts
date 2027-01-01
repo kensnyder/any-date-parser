@@ -15,3 +15,10 @@ testDates({
   locales: ['en-US'],
   formats: ['yyyy/MM/dd', 'yyyy/M/dd', 'yyyy/MM/d', 'yyyy/M/d'],
 });
+
+testDates({
+  name: 'year month',
+  expected: { year: 1973, month: 5 },
+  locales: ['en-US'],
+  formats: ['yyyy-MM', 'yyyy/MM'],
+});
